@@ -27,10 +27,17 @@ The application allows users to create, view, and delete notes through a clean a
 
 **Application Screenshots**
 
-1. Home Screen
-2. Add Note Dialog
-3. Notes List
-4. Delete Confirmation
+**1. Home Screen**
+![Home Screen](screenshots/Home_Screen.png)
+
+**2. Add Note Dialog**
+![Add Note Dialog](screenshots/Add_Notes.png)
+
+**3. Notes List**
+![Notes List](screenshots/Notes_preview.png)
+
+**4. Delete Confirmation**
+![Delete Confirmation](screenshots/Delete_Confirmation.png)
 
 **How to Run the Project**
 
