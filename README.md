@@ -25,9 +25,12 @@ The application allows users to create, view, and delete notes through a clean a
 - ViewModel
 - StateFlow
 
-Application Screenshots
+**Application Screenshots**
 
-Screenshots will be added here.
+1. Home Screen
+2. Add Note Dialog
+3. Notes List
+4. Delete Confirmation
 
 **How to Run the Project**
 
